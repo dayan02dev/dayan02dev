@@ -4,8 +4,6 @@ DevOps engineer at [ESDS Software Solution](https://www.esds.co.in). In open sou
 
 **Focus:** Apache Arrow / ADBC and Rust data infra · observability (Prometheus, OpenTelemetry, PromQL) · DevOps
 
-**Open to:** LFX Mentorship 2027 and paid work on data infrastructure or observability.
-
 ## Open source
 
 49 merged pull requests in 12 projects I don't maintain (Nov–Dec 2026). Most fix a wrong result, a crash or a hang that users can hit, and ship with a regression test.
