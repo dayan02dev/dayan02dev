@@ -6,7 +6,7 @@ DevOps engineer at [ESDS Software Solution](https://www.esds.co.in). In open sou
 
 ## Open source
 
-49 merged pull requests in 12 projects I don't maintain (Nov–Dec 2026). Most fix a wrong result, a crash or a hang that users can hit, and ship with a regression test.
+50 merged pull requests in 12 projects I don't maintain (Nov–Dec 2026). Most fix a wrong result, a crash or a hang that users can hit, and ship with a regression test.
 
 **Selected fixes**
 
@@ -29,13 +29,13 @@ DevOps engineer at [ESDS Software Solution](https://www.esds.co.in). In open sou
 | [SQLGlot](https://github.com/tobymao/sqlglot/pulls?q=is%3Apr+author%3Adayan02dev+is%3Amerged) | 3 | Spark / Presto → DuckDB transpiling |
 | [Prometheus client_golang](https://github.com/prometheus/client_golang/pulls?q=is%3Apr+author%3Adayan02dev+is%3Amerged) | 2 | Gather performance, docs |
 | [Apache SedonaDB](https://github.com/apache/sedona-db/pulls?q=is%3Apr+author%3Adayan02dev+is%3Amerged) | 2 | geometry predicates |
-| [LanceDB](https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3Adayan02dev+is%3Amerged) / [Lance](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Adayan02dev+is%3Amerged) | 2 + 1 | schemas, merge_insert, scans |
+| [LanceDB](https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3Adayan02dev+is%3Amerged) / [Lance](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Adayan02dev+is%3Amerged) | 2 + 2 | schemas, merge_insert, scans, Python errors |
 | [Apache Paimon Rust](https://github.com/apache/paimon-rust/pulls?q=is%3Apr+author%3Adayan02dev+is%3Amerged) | 1 | streaming reads |
 
-In review: [OpenTelemetry Go](https://github.com/open-telemetry/opentelemetry-go/pulls?q=is%3Apr+author%3Adayan02dev) (span `End` race, test deflake), [client_golang](https://github.com/prometheus/client_golang/pull/2310), [arrow-rs](https://github.com/apache/arrow-rs/pulls?q=is%3Apr+author%3Adayan02dev+is%3Aopen).
+In review: [GreptimeDB #11827](https://github.com/GreptimeTeam/greptimedb/pull/11827) (refuse unappliable rows before the WAL append), [Prometheus #21075](https://github.com/prometheus/prometheus/pull/21075) (duplicate native histograms), [arrow-rs #12864](https://github.com/apache/arrow-rs/pull/12864) (Avro REE writer, approved), [client_golang #2310](https://github.com/prometheus/client_golang/pull/2310) (approved), [OpenTelemetry Go](https://github.com/open-telemetry/opentelemetry-go/pulls?q=is%3Apr+author%3Adayan02dev) (span `End` race, test deflake), [Lance](https://github.com/lance-format/lance/pull/14087) and [LanceDB](https://github.com/lancedb/lancedb/pull/7696).
 
 <details>
-<summary>All 49 merged PRs, one line each</summary>
+<summary>All 50 merged PRs, one line each</summary>
 
 **Apache Arrow — arrow-rs**
 - [#12242](https://github.com/apache/arrow-rs/pull/12242) `null_if_overflow_precision` keeps the decimal's precision and scale (`9.9` had come back as `0.0000000099`).
@@ -93,6 +93,7 @@ In review: [OpenTelemetry Go](https://github.com/open-telemetry/opentelemetry-go
 - [sedona-db#1654](https://github.com/apache/sedona-db/pull/1654) Line-covers-line predicates terminate and check every segment.
 - [paimon-rust#1621](https://github.com/apache/paimon-rust/pull/1621) Streaming reads deliver `INSERT OVERWRITE` rows of append tables, as the Java reader does.
 - [lance#11092](https://github.com/lance-format/lance/pull/11092) Filtered scans with `limit`/`offset` return the right rows for mixed index predicates.
+- [lance#13941](https://github.com/lance-format/lance/pull/13941) UDF exceptions reach the caller, and exhausted write retries raise `CommitConflictError`.
 - [lancedb#5036](https://github.com/lancedb/lancedb/pull/5036) Reopening a table with `exist_ok` accepts Lance's normalised schema.
 - [lancedb#5297](https://github.com/lancedb/lancedb/pull/5297) `merge_insert` accepts nullable input on tables with a primary key.
 
